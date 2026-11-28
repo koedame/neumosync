@@ -74,6 +74,10 @@ The quarter-note slider starts at 75%, the accent at 100%, and the eighth, sixte
 
 To report a vulnerability, follow [SECURITY.md](SECURITY.md).
 
+## Contributing
+
+This repository does not accept outside contributions: pull requests are not reviewed or merged and may be closed without a reply. Issues are turned off for this repository. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+
 ## License
 
 [MIT](LICENSE)
