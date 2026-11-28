@@ -74,6 +74,10 @@ bun run tauri dev
 
 脆弱性は [SECURITY.md](SECURITY.md) の手順で報告してください。
 
+## 貢献について
+
+このリポジトリは外部からの貢献を受け付けません。Pull Request はレビューもマージもせず、返事なく閉じることがあります。Issue は無効にしています。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md) を見てください。
+
 ## ライセンス
 
 [MIT](LICENSE)
